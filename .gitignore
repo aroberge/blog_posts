@@ -1,0 +1,4 @@
+*.bat
+_*
+.venv/
+MAKEFILE
